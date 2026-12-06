@@ -405,52 +405,28 @@ section { position: relative; scroll-margin-top: calc(var(--nav-h, 96px) + 16px)
 
 /* footer: a shop-front sign — GPT striped wallpaper (assets/scene/wallpaper.webp), the Hunny mark in antique gold with a
    small tracked caption, then contact and address in cream serif, stacked and centred between two hairline rules */
-.ft { --fade: clamp(420px, 44vw, 680px); position: relative; margin-top: -1px; color: #4A2410; text-align: center;
+.ft { --fade: clamp(280px, 27vw, 440px); position: relative; margin-top: -1px; color: #4A2410; text-align: center;
   display: grid; justify-items: center; overflow: hidden;
-  /* a two-stage blend from the honey order section: first the honey eases into the wallpaper's own average colour (a flat
-     wash), then the stripes come up out of that wash, slowly at first (smootherstep^1.7, since the eye catches faint stripes early),
-     so no band shows where they start */
+  /* the honey of the order section above melts, with an eased curve, into the GPT honey–cream striped wallpaper */
   background: linear-gradient(to bottom,
-    rgba(253, 206, 28, 1.000) calc(var(--fade) * 0.000),
-    rgba(253, 206, 28, 0.998) calc(var(--fade) * 0.031),
-    rgba(253, 206, 28, 0.984) calc(var(--fade) * 0.062),
-    rgba(253, 206, 28, 0.951) calc(var(--fade) * 0.094),
-    rgba(253, 206, 28, 0.896) calc(var(--fade) * 0.125),
-    rgba(253, 206, 28, 0.820) calc(var(--fade) * 0.156),
-    rgba(253, 206, 28, 0.725) calc(var(--fade) * 0.188),
-    rgba(253, 206, 28, 0.616) calc(var(--fade) * 0.219),
-    rgba(253, 206, 28, 0.500) calc(var(--fade) * 0.250),
-    rgba(253, 206, 28, 0.384) calc(var(--fade) * 0.281),
-    rgba(253, 206, 28, 0.275) calc(var(--fade) * 0.312),
-    rgba(253, 206, 28, 0.180) calc(var(--fade) * 0.344),
-    rgba(253, 206, 28, 0.104) calc(var(--fade) * 0.375),
-    rgba(253, 206, 28, 0.049) calc(var(--fade) * 0.406),
-    rgba(253, 206, 28, 0.016) calc(var(--fade) * 0.438),
-    rgba(253, 206, 28, 0.002) calc(var(--fade) * 0.469),
-    rgba(253, 206, 28, 0.000) calc(var(--fade) * 0.500)),
-    linear-gradient(to bottom,
-    rgba(240, 195, 93, 1.000) calc(var(--fade) * 0.220),
-    rgba(240, 195, 93, 1.000) calc(var(--fade) * 0.269),
-    rgba(240, 195, 93, 0.999) calc(var(--fade) * 0.318),
-    rgba(240, 195, 93, 0.994) calc(var(--fade) * 0.366),
-    rgba(240, 195, 93, 0.979) calc(var(--fade) * 0.415),
-    rgba(240, 195, 93, 0.946) calc(var(--fade) * 0.464),
-    rgba(240, 195, 93, 0.888) calc(var(--fade) * 0.512),
-    rgba(240, 195, 93, 0.803) calc(var(--fade) * 0.561),
-    rgba(240, 195, 93, 0.692) calc(var(--fade) * 0.610),
-    rgba(240, 195, 93, 0.561) calc(var(--fade) * 0.659),
-    rgba(240, 195, 93, 0.421) calc(var(--fade) * 0.708),
-    rgba(240, 195, 93, 0.286) calc(var(--fade) * 0.756),
-    rgba(240, 195, 93, 0.170) calc(var(--fade) * 0.805),
-    rgba(240, 195, 93, 0.081) calc(var(--fade) * 0.854),
-    rgba(240, 195, 93, 0.027) calc(var(--fade) * 0.902),
-    rgba(240, 195, 93, 0.004) calc(var(--fade) * 0.951),
-    rgba(240, 195, 93, 0.000) calc(var(--fade) * 1.000)),
-    #F0C35D url(assets/scene/wallpaper-honey.webp) center / cover;
-  padding: max(calc(var(--fade) * .8), calc(var(--nav-h, 90px) + clamp(28px, 3.5vw, 56px))) 20px clamp(24px, 2.6vw, 36px); }   /* room for the docked sign */
+    rgba(253, 206, 28, 1) calc(var(--fade) * 0),
+    rgba(253, 206, 28, 1) calc(var(--fade) * 0.06),
+    rgba(253, 206, 28, 0.99) calc(var(--fade) * 0.13),
+    rgba(253, 206, 28, 0.96) calc(var(--fade) * 0.2),
+    rgba(253, 206, 28, 0.9) calc(var(--fade) * 0.28),
+    rgba(253, 206, 28, 0.8) calc(var(--fade) * 0.36),
+    rgba(253, 206, 28, 0.66) calc(var(--fade) * 0.45),
+    rgba(253, 206, 28, 0.5) calc(var(--fade) * 0.54),
+    rgba(253, 206, 28, 0.34) calc(var(--fade) * 0.63),
+    rgba(253, 206, 28, 0.2) calc(var(--fade) * 0.72),
+    rgba(253, 206, 28, 0.1) calc(var(--fade) * 0.81),
+    rgba(253, 206, 28, 0.03) calc(var(--fade) * 0.9),
+    rgba(253, 206, 28, 0) calc(var(--fade) * 1)),
+    #F0BE2A url(assets/scene/wallpaper-honey.webp) center / cover;
+  padding: max(calc(var(--fade) * .82), calc(var(--nav-h, 90px) + clamp(28px, 3.5vw, 56px))) 20px clamp(24px, 2.6vw, 36px); }   /* room for the docked sign */
 .ft::after { content: ""; position: absolute; inset: 0; pointer-events: none;   /* darker towards the bottom, as on an old wall */
   background: radial-gradient(ellipse 46% 52% at 50% 62%, rgba(255, 246, 222, .34), transparent 74%),   /* a soft light behind the text */
-    linear-gradient(to bottom, transparent var(--fade), rgba(90, 44, 8, .14)); }
+    linear-gradient(to bottom, transparent calc(var(--fade) * .9), rgba(90, 44, 8, .14)); }
 .ft > * { position: relative; z-index: 1; }
 .ft-mark { display: grid; justify-items: center; gap: clamp(10px, 1.1vw, 16px); }
 .ft-logo-wrap { display: block; filter: drop-shadow(0 1px 0 rgba(255, 244, 214, .7)) drop-shadow(0 6px 14px rgba(110, 56, 8, .22)); }
